@@ -1,2 +1,1 @@
-# nirasha-bataduvaarachchi.github.io
-Personal academic and professional website showcasing my research, publications, teaching, and other professional experiences
+Upload index.html, style.css and the entire assets folder to the root of your GitHub repository. Review all text and gallery captions before publication. CV download not included pending approval of public version. Google Scholar and LinkedIn links supplied by owner; external profile contents not verified. No proposal slides or unpublished methods included.
